@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Casa — RPG pós-apocalíptico</title>
+  </head>
+  <body>
+    <div id="game"></div>
+
+    <div id="hud">
+      <div id="crosshair"></div>
+      <div id="prompt"></div>
+      <section id="inspect" aria-live="polite">
+        <h2 id="inspect-title"></h2>
+        <div id="inspect-body"></div>
+        <footer>
+          <span><kbd>E</kbd> fechar</span>
+          <span id="inspect-id"></span>
+        </footer>
+      </section>
+    </div>
+
+    <div id="overlay" class="visible">
+      <h1 id="overlay-title">A Casa</h1>
+      <div class="hint">Clique para jogar</div>
+      <div class="controls">
+        <kbd>WASD</kbd><span>andar</span>
+        <kbd>Shift</kbd><span>correr</span>
+        <kbd>Espaço</kbd><span>pular</span>
+        <kbd>E</kbd><span>examinar / fechar</span>
+        <kbd>F</kbd><span>lanterna</span>
+        <kbd>Esc</kbd><span>pausar</span>
+      </div>
+      <div id="progress"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
